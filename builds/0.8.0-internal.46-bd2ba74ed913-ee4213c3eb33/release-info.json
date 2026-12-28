@@ -1,0 +1,13 @@
+{
+  "version": "0.8.0-internal.46",
+  "tag": "v0.8.0-internal.46",
+  "prerelease": true,
+  "assembly_version": "0.8.0.0",
+  "build": "0.8.0-internal.46-bd2ba74ed913-ee4213c3eb33",
+  "source_revision": "bd2ba74ed9133a9bafe00847daf0ef8782ab6419",
+  "source_url": "https://github.com/kakashihatakhae/agl-gcs/tree/bd2ba74ed9133a9bafe00847daf0ef8782ab6419",
+  "platform": "Windows 10/11 x64",
+  "runtime": ".NET Framework 4.7.2+",
+  "update_branch": "release",
+  "native_windows_validation": "not performed by this packager; see release notes and CI"
+}

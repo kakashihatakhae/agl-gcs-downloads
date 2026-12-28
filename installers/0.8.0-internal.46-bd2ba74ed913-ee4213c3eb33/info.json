@@ -1,0 +1,28 @@
+{
+  "build": "0.8.0-internal.46-bd2ba74ed913-ee4213c3eb33",
+  "file": "AGL-Planner-0.8.0-internal.46-Windows-x64-Setup.exe",
+  "size": 74705497,
+  "sha256": "6d3f897b41d2308afc5c8d512169a140942ca5fc610a799ff50207ada5139548",
+  "parts": [
+    {
+      "path": "installers/0.8.0-internal.46-bd2ba74ed913-ee4213c3eb33/0000",
+      "size": 20971520,
+      "sha256": "56e22f2204e3adb503781525e4b1cf8c251ba37638e14745afbd8ccd9b27d198"
+    },
+    {
+      "path": "installers/0.8.0-internal.46-bd2ba74ed913-ee4213c3eb33/0001",
+      "size": 20971520,
+      "sha256": "6db7c7b591057a9ea3cc74fd64d59987dedbe782a00d8eab7d5fca223ab61cce"
+    },
+    {
+      "path": "installers/0.8.0-internal.46-bd2ba74ed913-ee4213c3eb33/0002",
+      "size": 20971520,
+      "sha256": "c09069c8986c9bd64031b70d5bde5eacb2ce80e5612cd68145073b6600f70718"
+    },
+    {
+      "path": "installers/0.8.0-internal.46-bd2ba74ed913-ee4213c3eb33/0003",
+      "size": 11790937,
+      "sha256": "558e8c98c6a51b19a74dc52df7a405d0cc998e7dd3fe64f71f2b47d72102599c"
+    }
+  ]
+}
